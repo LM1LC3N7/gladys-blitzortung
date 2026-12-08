@@ -133,3 +133,5 @@ L'emplacement de vos maisons sert, à l'intérieur de l'intégration, à mesurer
 la distance des impacts et n'en sort jamais : le flux est le même pour tout
 le monde, rien n'est envoyé à Blitzortung.org à part le message
 d'abonnement.
+
+Blitzortung et son logo sont des marques de Blitzortung.org Contributors. Cette intégration est non officielle, sans lien avec Blitzortung.org Contributors ni approuvée par Blitzortung.org Contributors.

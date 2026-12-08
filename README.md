@@ -61,3 +61,5 @@ the multi-arch image to GHCR and publishes the GitHub Release.
 
 Apache-2.0. The lightning data belongs to Blitzortung.org and its
 volunteers, under their own terms.
+
+Blitzortung and its logo are trademarks of Blitzortung.org Contributors. This integration is unofficial and is not affiliated with, endorsed or sponsored by Blitzortung.org Contributors.

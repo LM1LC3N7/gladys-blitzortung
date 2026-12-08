@@ -123,3 +123,5 @@ message for 2 minutes, the connection is considered dead and replaced.
 The location of your houses is used inside the integration to measure the
 distance of the strikes and never leaves it: the feed is the same for
 everyone, nothing is sent to Blitzortung.org but the subscription message.
+
+Blitzortung and its logo are trademarks of Blitzortung.org Contributors. This integration is unofficial and is not affiliated with, endorsed or sponsored by Blitzortung.org Contributors.

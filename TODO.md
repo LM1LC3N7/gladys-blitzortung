@@ -44,3 +44,4 @@
   0/0); `test/helpers/coreFeature.js` now checks each one against the core
   model. `npm test` runs with `--test-timeout=60000`. `keywords`, `countries`
   and `gladys_version >= 5.3.0` wait until Gladys 5.3 is widespread.
+- 2026-12-08 — Logo: not found; blitzortung.org header shows the name as plain text, no logo image. Holder 'Blitzortung.org Contributors' read in the footer (2003-2026).
